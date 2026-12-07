@@ -1,5 +1,7 @@
 # sim6801
 
+> **This repository is archived.** As of [mc6801-tools 2.5.0](https://github.com/retrotinker/mc6801-tools/releases/tag/v2.5.0), sim6801 is part of [mc6801-tools](https://github.com/retrotinker/mc6801-tools), under `sim6801/`, with this repository's history. Its Fedora package, `sim6801`, is now built there as a subpackage (2.5.0 and later upgrade 1.1.0). Report issues and send changes there.
+
 `sim6801` is a headless simulator for the Motorola MC6801/MC6803 8-bit
 microprocessor and, with `-c 6301`, the Hitachi HD6301/HD6303, or with
 `-c 6800`, the Motorola MC6800 (MC6802, MC6808). It loads a
